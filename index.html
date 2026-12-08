@@ -3,7 +3,7 @@
 <head data-k>
 <meta charset="utf-8" data-k>
 <meta name="viewport" content="width=device-width, initial-scale=1" data-k>
-<title data-k>ปฏิทินวันหยุด 2570</title>
+<title data-k>ปฏิทินวันหยุดประจำปี</title>
 <link rel="icon" href="favicon.ico" sizes="48x48" data-k>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'> <defs> <clipPath id='s'><rect x='322' y='318' width='80' height='80' rx='18'/></clipPath> </defs> <rect width='512' height='512' rx='112' fill='%23001341'/> <rect x='84' y='112' width='344' height='320' rx='44' fill='%23ffffff'/> <path d='M84 156a44 44 0 0 1 44-44h256a44 44 0 0 1 44 44v52H84z' fill='%231942ff'/> <rect x='84' y='196' width='344' height='12' fill='%23c6f221'/> <rect x='160' y='78' width='30' height='74' rx='15' fill='%23c6f221'/> <rect x='322' y='78' width='30' height='74' rx='15' fill='%23c6f221'/> <g fill='%23dfe4ec'> <rect x='110' y='228' width='80' height='80' rx='18'/> <rect x='216' y='228' width='80' height='80' rx='18'/> <rect x='110' y='318' width='80' height='80' rx='18'/> </g> <rect x='322' y='228' width='80' height='80' rx='18' fill='%23ff7100'/> <rect x='216' y='318' width='80' height='80' rx='18' fill='%23c6f221'/> <g clip-path='url%28%23s%29'> <rect x='322' y='318' width='80' height='80' fill='%23c6f221'/> <path d='M402 318v80h-80z' fill='%23ff7100'/> </g> </svg>" data-k>
 <link rel="apple-touch-icon" href="apple-touch-icon.png" data-k>
@@ -18,7 +18,7 @@
 :root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#0f1a2e;--mute:#5d6b7a;--line:#e1e5ec;--card:#f5f7fa;--sun:#eef1f5;--mdA:#c6f221;--mdB:#1942ff;--tA:#001341;--tB:#ff7100;--tBt:#b84f00}
 body[data-v=md]{--pri:var(--mdB);--priInk:#fff;--stripe:var(--mdA);--hol:var(--mdA);--holInk:var(--tA);--chg:var(--mdB);--chgInk:#fff;--txt:var(--mdB)}
 body[data-v=md5]{--pri:var(--mdA);--priInk:var(--tA);--stripe:var(--mdB);--hol:var(--mdA);--holInk:var(--tA);--chg:var(--mdB);--chgInk:#fff;--txt:var(--mdB)}
-body[data-v=t101]{--pri:var(--tA);--priInk:#fff;--stripe:var(--tB);--hol:var(--tB);--holInk:#fff;--chg:var(--tB);--chgInk:#fff;--txt:var(--tA)}
+body[data-v=t101]{--pri:var(--tA);--priInk:#fff;--stripe:var(--tB);--hol:var(--tB);--holInk:#fff;--chg:var(--tA);--chgInk:#fff;--txt:var(--tA)}
 body[data-v=cmp]{--pri:var(--tA);--priInk:#fff;--txt:var(--tA)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -33,6 +33,13 @@ body[data-v=cmp] .top{border-image:linear-gradient(90deg,var(--ca) 50%,var(--cb)
 .seg button{border:0;background:transparent;color:var(--ink);font:600 15px/1 Prompt,sans-serif;padding:0 14px;min-height:44px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
 .seg i{width:14px;height:14px;border-radius:4px;display:inline-block;flex:none}
 .seg button[aria-pressed=true]{background:var(--pri);color:var(--priInk)}
+.yr{display:flex;align-items:center;gap:4px}
+.yb{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);font:700 22px/1 Prompt,sans-serif;color:var(--ink);cursor:pointer}
+#ySel{font:700 20px Prompt,sans-serif;min-height:44px;padding:0 10px;border-radius:10px;border:2px solid var(--ink);background:#fff;color:var(--ink)}
+.setup{border:2px dashed #c9d1dc;border-radius:14px;padding:18px;background:var(--card);margin-bottom:16px}
+.setup h3{font:700 19px Prompt,sans-serif;margin:0 0 6px;color:var(--tA)}.setup p{margin:0 0 12px;font-size:14.5px;color:var(--mute)}
+.ynote{border:1px solid var(--tB);background:#fff7f0;border-radius:12px;padding:12px 14px;margin-bottom:14px;font-size:14px;line-height:1.5}
+.ynote b{color:var(--tA)}.ynote ul{margin:6px 0;padding-left:18px}.ynote .row{margin-top:8px}
 .pairs{display:flex;flex-wrap:wrap;gap:8px;padding:12px max(4vw,16px) 0;align-items:center;font-size:14px;color:var(--mute)}
 .chip{font:500 14px/1 "IBM Plex Sans Thai",sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .chip[aria-pressed=true]{background:var(--tA);color:#fff;border-color:var(--tA)}
@@ -111,10 +118,11 @@ dialog::backdrop{background:rgba(0,19,65,.5)}
 </head>
 <body data-k data-v="md">
 <header class="top" data-k>
-  <h1>ปฏิทินวันหยุดตามประเพณี ปี 2570</h1>
+  <h1>ปฏิทินวันหยุดตามประเพณี ปี <span id="yH">2570</span></h1>
   <p id="sub">มดงานการป้าย และ บริษัท เดอะ 101 จำกัด</p>
 </header>
 <div class="bar" data-k>
+  <div class="yr" aria-label="เลือกปี"><button class="yb" id="yPrev" aria-label="ปีก่อน">‹</button><select id="ySel" aria-label="ปี พ.ศ."></select><button class="yb" id="yNext" aria-label="ปีถัดไป">›</button></div>
   <div class="seg" role="group" aria-label="เลือกมุมมอง" id="seg"></div>
   <div class="stats" id="stats"></div>
 </div>
@@ -131,6 +139,7 @@ dialog::backdrop{background:rgba(0,19,65,.5)}
 <main class="main" data-k>
   <section class="months" id="months" aria-label="ปฏิทิน 12 เดือน"></section>
   <aside class="side">
+    <div id="yNote"></div>
     <h2 id="listTitle">รายการวันหยุด</h2>
     <div class="legend" id="legend"></div>
     <ul class="list" id="list"></ul>
@@ -143,7 +152,8 @@ dialog::backdrop{background:rgba(0,19,65,.5)}
 <script type="application/json" id="state" data-k>null</script>
 <script data-k>
 {
-const Y=2027, BE=2570;
+let BE=2570, Y=2027;
+function setYear(be){BE=+be;Y=BE-543}
 const MN=["มกราคม","กุมภาพันธ์","มีนาคม","เมษายน","พฤษภาคม","มิถุนายน","กรกฎาคม","สิงหาคม","กันยายน","ตุลาคม","พฤศจิกายน","ธันวาคม"];
 const MS=["ม.ค.","ก.พ.","มี.ค.","เม.ย.","พ.ค.","มิ.ย.","ก.ค.","ส.ค.","ก.ย.","ต.ค.","พ.ย.","ธ.ค."];
 const WD=["อาทิตย์","จันทร์","อังคาร","พุธ","พฤหัสบดี","ศุกร์","เสาร์"];
@@ -180,13 +190,13 @@ const HMD5=mk([
  ["2027-12-30","แลกวันหยุด (วันพุธที่ 13 ต.ค. 70 วันนวมินทรมหาราช)","แลกวันหยุด"],
  ["2027-12-31","วันสิ้นปี","วันหยุดตามประเพณี"]]);
 const GR={
-  md:{tab:'มดงาน จ.–ส.',full:'มดงานการป้าย · พนักงานทำงาน จ.–ส.',short:'มดงาน จ.–ส.',mini:'จ.–ส.',off:[0],def:H101,baseName:'101',sw:`linear-gradient(135deg,${C.mdA} 50%,${C.mdB} 50%)`,fill:C.mdA,ink:C.tA,txt:C.mdB,head:C.mdB,headInk:'#fff',stripe:C.mdA},
-  md5:{tab:'มดงาน จ.–ศ.',full:'มดงานการป้าย · พนักงานทำงาน จ.–ศ.',short:'มดงาน จ.–ศ.',mini:'จ.–ศ.',off:[0,6],def:HMD5,baseName:'ค่าตั้งต้น จ.–ศ.',sw:`linear-gradient(135deg,${C.mdB} 50%,${C.mdA} 50%)`,fill:C.mdB,ink:'#fff',txt:C.mdB,head:C.mdA,headInk:C.tA,stripe:C.mdB},
-  t101:{tab:'เดอะ 101',full:'บริษัท เดอะ 101 จำกัด',short:'เดอะ 101',mini:'101',off:[0],def:H101,sw:`linear-gradient(135deg,${C.tB} 50%,${C.tA} 50%)`,fill:C.tB,ink:'#fff',txt:C.tBt,head:C.tA,headInk:'#fff',stripe:C.tB}
+  md:{tab:'มดงาน จ.–ส.',full:'มดงานการป้าย · พนักงานทำงาน จ.–ส.',short:'มดงาน จ.–ส.',mini:'จ.–ส.',off:[0],baseName:' 101',sw:`linear-gradient(135deg,${C.mdA} 50%,${C.mdB} 50%)`,fill:C.mdA,ink:C.tA,txt:C.mdB,head:C.mdB,headInk:'#fff',stripe:C.mdA},
+  md5:{tab:'มดงาน จ.–ศ.',full:'มดงานการป้าย · พนักงานทำงาน จ.–ศ.',short:'มดงาน จ.–ศ.',mini:'จ.–ศ.',off:[0,6],baseName:'ค่าตั้งต้น',sw:`linear-gradient(135deg,${C.mdB} 50%,${C.mdA} 50%)`,fill:C.mdB,ink:'#fff',txt:C.mdB,head:C.mdA,headInk:C.tA,stripe:C.mdB},
+  t101:{tab:'เดอะ 101',full:'บริษัท เดอะ 101 จำกัด',short:'เดอะ 101',mini:'101',off:[0],baseName:'ค่าตั้งต้น',sw:`linear-gradient(135deg,${C.tB} 50%,${C.tA} 50%)`,fill:C.tB,ink:'#fff',txt:C.tBt,head:C.tA,headInk:'#fff',stripe:C.tB}
 };
 const PAIRS=[['md','t101'],['md5','t101'],['md','md5'],['md','md5','t101']];
 const TRI_STRIPE=`linear-gradient(90deg,${'#c6f221'} 33.3%,${'#1942ff'} 33.3% 66.6%,${'#ff7100'} 66.6%)`;
-const EDIT=g=>g==='md'||g==='md5';
+const EDIT=g=>(g in GR)&&!!YD();
 
 /* capture the page as authored, before anything renders, so a shared save can rebuild it */
 const own=el=>el.hasAttribute('data-k');
@@ -204,28 +214,91 @@ const clone=o=>JSON.parse(JSON.stringify(o));
 const daysIn=m=>new Date(Date.UTC(Y,m+1,0)).getUTCDate();
 const firstDow=m=>new Date(Date.UTC(Y,m,1)).getUTCDay();
 
-/* state: {md:{hol},md5:{hol},updated} — older saves kept md's list at top level */
+/* ===== หลายปี =====
+   ALL = {years:{[พ.ศ.]:{md:{hol},md5:{hol},t101:{hol},base:{md,md5,t101},note}}, updated}
+   ปีใหม่สร้างจากปีก่อน: คัดลอกวันหยุดวันที่ตายตัว (FIXED) ที่ปีก่อนให้หยุด แล้วคำนวณวันชดเชยใหม่ตามวันหยุดประจำสัปดาห์ของแต่ละกลุ่ม
+   วันหยุดทางจันทรคติ (LUNAR) วันที่เปลี่ยนทุกปี ระบบจะเตือนให้เพิ่มเอง */
+const FIXED=[
+ ['01-01','วันขึ้นปีใหม่',['ปีใหม่']],
+ ['04-06','วันจักรี',['จักรี']],
+ ['04-13','วันสงกรานต์',['สงกรานต์']],['04-14','วันสงกรานต์',['สงกรานต์']],['04-15','วันสงกรานต์',['สงกรานต์']],
+ ['05-01','วันแรงงานแห่งชาติ',['แรงงาน']],
+ ['05-04','วันฉัตรมงคล',['ฉัตรมงคล']],
+ ['06-03','วันเฉลิมพระชนมพรรษาสมเด็จพระนางเจ้าสุทิดาฯ พระบรมราชินี',['สุทิดา','พระบรมราชินี']],
+ ['07-28','วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว รัชกาลที่ 10',['รัชกาลที่ 10','ร.10']],
+ ['08-12','วันคล้ายวันพระราชสมภพ สมเด็จพระนางเจ้าสิริกิติ์ และวันแม่แห่งชาติ',['วันแม่','สิริกิติ์']],
+ ['10-13','วันนวมินทรมหาราช',['นวมินทร']],
+ ['10-23','วันปิยมหาราช',['ปิยมหาราช']],
+ ['12-05','วันคล้ายวันพระบรมราชสมภพ ร.9 วันชาติ และวันพ่อแห่งชาติ',['วันพ่อ','ร.9']],
+ ['12-10','วันรัฐธรรมนูญ',['รัฐธรรมนูญ']],
+ ['12-31','วันสิ้นปี',['สิ้นปี']]];
+const LUNAR=['มาฆบูชา','วิสาขบูชา','อาสาฬหบูชา','เข้าพรรษา','พืชมงคล'];
+const seed2570=()=>({md:{hol:clone(H101)},md5:{hol:clone(HMD5)},t101:{hol:clone(H101)},base:{md:clone(H101),md5:clone(HMD5),t101:clone(H101)}});
 let saved=null;try{saved=JSON.parse($('state').textContent)}catch(e){}
-const fresh=()=>({md:{hol:clone(H101)},md5:{hol:clone(HMD5)},updated:null});
-let S=fresh();
-if(saved){if(saved.md)S=saved;else if(saved.hol){S.md.hol=saved.hol;S.updated=saved.updated||null}if(!S.md5)S.md5={hol:clone(HMD5)}}
-let sharedVer=JSON.stringify(S);
-try{const loc=JSON.parse(localStorage.getItem('md-hol-2570-v2')||'null');if(loc&&loc.base===sharedVer&&loc.data)S=loc.data}catch(e){}
+let ALL={years:{2570:seed2570()},updated:null};
+if(saved){
+  if(saved.years)ALL=saved;
+  else{const y=ALL.years[2570];if(saved.md){y.md=saved.md;if(saved.md5)y.md5=saved.md5}else if(saved.hol)y.md.hol=saved.hol;ALL.updated=saved.updated||null}
+}
+let sharedVer=JSON.stringify(ALL);
+try{const loc=JSON.parse(localStorage.getItem('hol-sys-v3')||'null');if(loc&&loc.base===sharedVer&&loc.data)ALL=loc.data}catch(e){}
+const YD=()=>ALL.years[BE];
+const yearsWithData=()=>Object.keys(ALL.years).map(Number).sort((a,b)=>a-b);
+const CUR_BE=new Date().getFullYear()+543;
+{let y=0;try{y=+localStorage.getItem('hol-sys-year')||0}catch(e){}const ys=yearsWithData();if(!y)y=ys.find(v=>v>=CUR_BE)||ys[ys.length-1]||CUR_BE;setYear(y)}
 let view='md', pair=3, hist=[], moving=null, artifactCap=null, dl=null;
 try{const v=localStorage.getItem('md-hol-view2');if(['md','md5','t101','cmp'].includes(v))view=v;const ps=localStorage.getItem('md-hol-pair'),p=+ps;if(ps!==null&&PAIRS[p])pair=p}catch(e){}
 
-const listOf=g=>g==='t101'?H101:S[g].hol;
+const mmdd=k=>k.slice(5);
+const kOf=(be,md)=>`${be-543}-${md}`;
+const dowK=k=>{const [y,m,d]=k.split('-').map(Number);return new Date(Date.UTC(y,m-1,d)).getUTCDay()};
+const addDay=k=>{const [y,m,d]=k.split('-').map(Number);const t=new Date(Date.UTC(y,m-1,d+1));return t.toISOString().slice(0,10)};
+function genYear(src,dst){
+  const S0=ALL.years[src], out={base:{}}, note={from:src,copied:{},auto:{},lunar:[],skip:[]};
+  ['t101','md','md5'].forEach(g=>{
+    const prev=S0[g].hol, list=[];
+    FIXED.forEach(([md,name,keys])=>{
+      const same=FIXED.filter(f=>f[2][0]===keys[0]).length>1, [mm,dd]=md.split('-').map(Number), dateTxt=`${dd} ${MS[mm-1]}`;
+      const hit=prev.some(h=>{
+        const orig=h.from||h.d, isSub=h.type==='แลกวันหยุด'||h.type==='ชดเชย';
+        if(!isSub&&mmdd(orig)===md)return true;
+        return isSub&&keys.some(x=>h.name.includes(x))&&(!same||h.name.includes(dateTxt));
+      });
+      if(hit){const old=prev.find(h=>h.type!=='แลกวันหยุด'&&h.type!=='ชดเชย'&&mmdd(h.from||h.d)===md);list.push({d:kOf(dst,md),name:old?old.name:name,type:'วันหยุดตามประเพณี'})}
+    });
+    prev.filter(h=>h.type==='วันหยุดบริษัท').forEach(h=>{const md=mmdd(h.from||h.d);if(!list.some(x=>mmdd(x.d)===md))list.push({d:kOf(dst,md),name:h.name,type:'วันหยุดบริษัท',chk:1})});
+    note.copied[g]=list.length;
+    /* วันชดเชย: วันหยุดที่ตรงวันหยุดประจำสัปดาห์ → เลื่อนไปวันทำงานถัดไป */
+    const off=GR[g].off, taken=new Set(list.map(h=>h.d));let na=0;
+    list.slice().sort((a,b)=>a.d<b.d?-1:1).forEach(h=>{
+      if(!off.includes(dowK(h.d)))return;
+      let k=addDay(h.d);while(off.includes(dowK(k))||taken.has(k))k=addDay(k);
+      if(+k.slice(0,4)!==dst-543){const [y2,m2,d2]=h.d.split('-').map(Number);const t=`${h.name.split(' (')[0]} ${d2} ${MS[m2-1]} ตรงวัน${WD[dowK(h.d)]} วันชดเชยตกไปปีถัดไป`;let e=note.skip.find(x=>x.t===t);if(!e)note.skip.push(e={t,gs:[]});e.gs.push(GR[g].mini);return}
+      const [yy,mm,dd]=h.d.split('-').map(Number);
+      list.push({d:k,name:`ชดเชย${h.name} (ตรงวัน${WD[dowK(h.d)]}ที่ ${dd} ${MS[mm-1]} ${String(dst).slice(2)})`,type:'ชดเชย',auto:1});taken.add(k);na++;
+    });
+    note.auto[g]=na;
+    prev.forEach(h=>LUNAR.forEach(x=>{if(h.name.includes(x)&&!note.lunar.includes(x))note.lunar.push(x)}));
+    list.sort((a,b)=>a.d<b.d?-1:1);
+    out[g]={hol:list};out.base[g]=clone(list);
+  });
+  out.note=note;return out;
+}
+function nearestSrc(be){const ys=yearsWithData();return ys.filter(v=>v<be).pop()||ys.find(v=>v>be)}
+
+const listOf=g=>YD()?YD()[g].hol:[];
 const offFor=(g,k)=>GR[g].off.includes(dow(k));
 const isOff=k=>view==='cmp'?PAIRS[pair].every(g=>offFor(g,k)):offFor(view,k);
 const workDays=g=>{const set=new Set(listOf(g).map(h=>h.d));let n=0;for(let m=0;m<12;m++)for(let d=1;d<=daysIn(m);d++){const k=key(m,d);if(!offFor(g,k)&&!set.has(k))n++}return n};
-const defMap=g=>new Map(GR[g].def.map(h=>[h.d,h]));
-const changed=(g,h)=>EDIT(g)&&(!!h.from||!defMap(g).has(h.d));
+const defMap=g=>new Map((g==='md'?listOf('t101'):(YD()&&YD().base&&YD().base[g])||[]).map(h=>[h.d,h]));
+const changed=(g,h)=>!!h.from||!!h.auto||!defMap(g).has(h.d);
 const tagOf=(g,h)=>{
-  if(!EDIT(g))return {t:h.type,c:''};
+  if(h.auto)return {t:'ชดเชยคำนวณอัตโนมัติ · ตรวจสอบ',c:'r'};
+  if(h.chk)return {t:'วันหยุดบริษัทจากปีก่อน · ตรวจสอบ',c:'r'};
   if(h.from)return {t:`ย้ายจาก ${fmtS(h.from)}`,c:'o'};
   const o=defMap(g).get(h.d), bn=GR[g].baseName;
-  if(!o)return {t:`เพิ่มใหม่ (ไม่มีใน${bn==='101'?' 101':bn})`,c:'o'};
-  return o.name===h.name?{t:`ตรงกับ${bn==='101'?' 101':bn}`,c:''}:{t:'ตรงวัน · แก้ชื่อ',c:''};
+  if(!o)return {t:`เพิ่มใหม่ (ไม่มีใน${bn})`,c:'o'};
+  return o.name===h.name?{t:`ตรงกับ${bn}`,c:''}:{t:'ตรงวัน · แก้ชื่อ',c:''};
 };
 function union3(){
   const G=PAIRS[pair], maps=Object.fromEntries(G.map(g=>[g,new Map(listOf(g).map(h=>[h.d,h]))]));
@@ -238,9 +311,9 @@ function union(){
 }
 const kindLabel=kind=>{const [A,B]=PAIRS[pair];return kind==='both'?'หยุดทั้งคู่':kind==='oa'?'เฉพาะ'+GR[A].short:'เฉพาะ'+GR[B].short};
 
-function persist(){try{localStorage.setItem('md-hol-2570-v2',JSON.stringify({base:sharedVer,data:S}))}catch(e){}}
-function dirty(){return JSON.stringify(S)!==sharedVer}
-function commit(fn,msg){hist.push(clone(S));if(hist.length>50)hist.shift();fn();['md','md5'].forEach(g=>S[g].hol.sort((a,b)=>a.d<b.d?-1:1));persist();render();if(msg)toast(msg)}
+function persist(){try{localStorage.setItem('hol-sys-v3',JSON.stringify({base:sharedVer,data:ALL}))}catch(e){}}
+function dirty(){return JSON.stringify(ALL)!==sharedVer}
+function commit(fn,msg){hist.push(clone(ALL));if(hist.length>50)hist.shift();fn();if(YD())['md','md5','t101'].forEach(g=>YD()[g].hol.sort((a,b)=>a.d<b.d?-1:1));persist();render();if(msg)toast(msg)}
 function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2200)}
 const sw=(bg,label,extra='')=>`<span><i style="background:${bg};${extra}"></i>${esc(label)}</span>`;
 const dtCell=(k,color)=>`<div class="dt"${color?` style="color:${color}"`:''}>${parts(k).d}<small>${MS[parts(k).m]} · ${WS[dow(k)]}</small></div>`;
@@ -249,6 +322,9 @@ $('seg').innerHTML=['md','md5','t101'].map(g=>`<button data-v="${g}"><i style="b
 
 function render(){
   document.body.dataset.v=view;
+  $('yH').textContent=BE;
+  {const ys=yearsWithData(),lo=Math.min(...ys,CUR_BE,BE),hi=Math.max(...ys,CUR_BE,BE)+2;let o='';for(let y=lo;y<=hi;y++)o+=`<option value="${y}"${y===BE?' selected':''}>${y}${ALL.years[y]?'':' (ยังไม่มีข้อมูล)'}</option>`;$('ySel').innerHTML=o}
+  renderNote();
   [...$('seg').children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.v===view)));
   const [A,B]=PAIRS[pair], G=PAIRS[pair], tri=G.length===3;
   document.querySelector('.top').style.borderImage=view==='cmp'&&tri?TRI_STRIPE+' 1':'';
@@ -273,7 +349,7 @@ function render(){
       else if(U){const u=uMap.get(k);if(u){cls+=' '+u.kind;lab+=' — '+kindLabel(u.kind);if(u.kind==='both')inner=`<b>${d}</b>`}else if(isOff(k))cls+=' off'}
       else{const h=set.get(k);
         if(h){cls+=changed(view,h)?' new':' hol';lab+=' — '+h.name}
-        else if(dm&&dm.has(k)){cls+=' gone';lab+=' — ค่าตั้งต้นหยุด แต่ตอนนี้ไม่หยุด'}
+        else if(dm&&dm.has(k)){cls+=' gone';lab+=` — ${view==='md'?'101':'ค่าตั้งต้น'}หยุด แต่ตอนนี้ไม่หยุด`}
         else if(isOff(k))cls+=' off'}
       if(k===tk)cls+=' today';
       html+=`<button class="${cls}" data-k="${k}" title="${esc(lab)}" aria-label="${esc(lab)}">${inner}</button>`;
@@ -309,27 +385,52 @@ function render(){
   }else{
     $('listTitle').textContent='วันหยุด '+GR[view].full;
     const offTxt=GR[view].off.length>1?'วันหยุดประจำสัปดาห์ (ส.–อา.)':'วันหยุดประจำสัปดาห์ (อา.)';
-    $('legend').innerHTML=EDIT(view)
-      ?sw(C.mdA,'วันหยุด (ตรงค่าตั้งต้น)')+sw(C.mdB,'ปรับเปลี่ยน')+sw('#fff','ค่าตั้งต้นหยุด แต่ตอนนี้ไม่หยุด',`box-shadow:inset 0 0 0 2px ${C.tB}`)+sw(C.sun,offTxt,'border:1px solid #d5dbe3')
-      :sw(C.tB,'วันหยุดตามประกาศ')+sw(C.sun,offTxt,'border:1px solid #d5dbe3');
+    const bnm=view==='md'?'กับ 101':'ค่าตั้งต้น';
+    $('legend').innerHTML=sw('var(--hol)','วันหยุด (ตรง'+bnm+')')+sw('var(--chg)','ปรับเปลี่ยน / ชดเชยอัตโนมัติ')+sw('#fff',(view==='md'?'101':'ค่าตั้งต้น')+'หยุด แต่ตอนนี้ไม่หยุด',`box-shadow:inset 0 0 0 2px ${C.tB}`)+sw(C.sun,offTxt,'border:1px solid #d5dbe3');
     $('list').innerHTML=list.map(h=>{const t=tagOf(view,h);return `<li data-k="${h.d}" class="${t.c?'li-new':''}">${dtCell(h.d)}<div><div class="nm">${esc(h.name)}</div><span class="tag ${t.c}">${esc(t.t)}</span></div></li>`}).join('')||'<li style="cursor:default"><div></div><div class="nm">ยังไม่มีวันหยุด — กดวันในปฏิทินเพื่อเพิ่ม</div></li>';
-    const gone=dm?GR[view].def.filter(h=>!set.has(h.d)):[];
-    $('gone').innerHTML=gone.length?`<div class="gone-h">ค่าตั้งต้นหยุด แต่ตอนนี้ไม่หยุด (${gone.length})</div><ul class="list">${gone.map(h=>`<li data-k="${h.d}" data-back="1">${dtCell(h.d,C.tBt)}<div><div class="nm">${esc(h.name)}</div><span class="tag r">กดเพื่อคืนเป็นวันหยุด</span></div></li>`).join('')}</ul>`:'';
+    const gone=dm?[...dm.values()].filter(h=>!set.has(h.d)):[];
+    $('gone').innerHTML=gone.length?`<div class="gone-h">${view==='md'?'101':'ค่าตั้งต้น'}หยุด แต่ตอนนี้ไม่หยุด (${gone.length})</div><ul class="list">${gone.map(h=>`<li data-k="${h.d}" data-back="1">${dtCell(h.d,C.tBt)}<div><div class="nm">${esc(h.name)}</div><span class="tag r">กดเพื่อคืนเป็นวันหยุด</span></div></li>`).join('')}</ul>`:'';
     const nch=EDIT(view)?list.filter(h=>changed(view,h)).length+gone.length:0;
-    $('stats').innerHTML=`<div class="stat" style="--c:var(--txt)"><b>${list.length}</b><span>วันหยุดประเพณี</span></div><div class="stat"><b>${workDays(view)}</b><span>วันทำงานทั้งปี</span></div>${EDIT(view)?`<div class="stat" style="--c:var(--tBt)"><b>${nch}</b><span>จุดที่ปรับจากค่าตั้งต้น</span></div>`:''}`;
+    $('stats').innerHTML=!YD()?'':`<div class="stat" style="--c:var(--txt)"><b>${list.length}</b><span>วันหยุดประเพณี</span></div><div class="stat"><b>${workDays(view)}</b><span>วันทำงานทั้งปี</span></div>${EDIT(view)?`<div class="stat" style="--c:var(--tBt)"><b>${nch}</b><span>จุดที่ปรับจากค่าตั้งต้น</span></div>`:''}`;
   }
   $('sub').textContent=view==='md'?'มดงานการป้าย · พนักงานทำงานจันทร์–เสาร์ (หยุดวันอาทิตย์) · ตั้งต้นจากประกาศของ เดอะ 101'
     :view==='md5'?'มดงานการป้าย · พนักงานทำงานจันทร์–ศุกร์ (หยุดเสาร์–อาทิตย์) · วันหยุดที่ตรงวันเสาร์ ลงวันชดเชยวันจันทร์'
-    :view==='t101'?'บริษัท เดอะ 101 จำกัด · ประกาศวันหยุดตามประเพณี (ดูอย่างเดียว)':tri?'เทียบวันหยุด มดงาน จ.–ส. · มดงาน จ.–ศ. · เดอะ 101 ในปฏิทินเดียว':`เทียบวันหยุด ${GR[A].full} กับ ${GR[B].full}`;
-  $('bUndo').hidden=$('bReset').hidden=!EDIT(view);
-  $('bReset').textContent=view==='md'?'ตั้งค่าตาม 101':'ตั้งค่าเริ่มต้น จ.–ศ.';
+    :view==='t101'?'บริษัท เดอะ 101 จำกัด · ประกาศวันหยุดตามประเพณี · แก้ให้ตรงประกาศของแต่ละปีได้':tri?'เทียบวันหยุด มดงาน จ.–ส. · มดงาน จ.–ศ. · เดอะ 101 ในปฏิทินเดียว':`เทียบวันหยุด ${GR[A].full} กับ ${GR[B].full}`;
+  $('bUndo').hidden=!hist.length;$('bReset').hidden=!EDIT(view);
+  $('bReset').textContent=view==='md'?'ตั้งค่าตาม 101':'กลับไปค่าตั้งต้นของปีนี้';
   $('bUndo').disabled=!hist.length;
   $('bSave').hidden=!(artifactCap&&EDIT(view));
   $('bSave').disabled=!dirty();
-  $('note').textContent=view==='t101'?'ประกาศของ 101 — ดูอย่างเดียว':view==='cmp'?(PAIRS[pair].length===3?'กดวันเพื่อดูรายละเอียดของทุกกลุ่ม':'กดวันเพื่อดูรายละเอียดของทั้งคู่'):dirty()?(artifactCap?'มีการแก้ที่ยังไม่บันทึกให้ทุกคน':'แก้แล้ว · เก็บไว้ในเบราว์เซอร์นี้'):(S.updated?`บันทึกล่าสุด ${S.updated}`:'กดวันในปฏิทินเพื่อเพิ่ม ย้าย หรือลบวันหยุด');
+  $('note').textContent=!YD()?`ปี ${BE} ยังไม่มีวันหยุด`:view==='cmp'?(PAIRS[pair].length===3?'กดวันเพื่อดูรายละเอียดของทุกกลุ่ม':'กดวันเพื่อดูรายละเอียดของทั้งคู่'):dirty()?(artifactCap?'มีการแก้ที่ยังไม่บันทึกให้ทุกคน':'แก้แล้ว · เก็บไว้ในเบราว์เซอร์นี้'):(ALL.updated?`บันทึกล่าสุด ${ALL.updated}`:'กดวันในปฏิทินเพื่อเพิ่ม ย้าย หรือลบวันหยุด');
   document.body.classList.toggle('moving',!!moving);
-  if(moving)$('bannerTxt').textContent=`กำลังย้าย "${S[view].hol.find(h=>h.d===moving)?.name||''}" จาก ${fmtS(moving)} — กดวันใหม่ในปฏิทิน`;
+  if(moving)$('bannerTxt').textContent=`กำลังย้าย "${YD()[view].hol.find(h=>h.d===moving)?.name||''}" จาก ${fmtS(moving)} — กดวันใหม่ในปฏิทิน`;
 }
+function renderNote(){
+  const y=YD();
+  if(!y){
+    const src=nearestSrc(BE);
+    $('yNote').innerHTML=`<div class="setup"><h3>ยังไม่มีวันหยุดของปี ${BE}</h3><p>${src?`สร้างจากปี ${src} ได้เลย ระบบจะคัดลอกวันหยุดวันที่ตายตัวที่ปี ${src} ให้หยุด และคำนวณวันชดเชยใหม่ตามวันหยุดประจำสัปดาห์ของแต่ละกลุ่ม`:'เริ่มจากปฏิทินว่าง แล้วกดวันเพื่อเพิ่มวันหยุด'}</p><div class="row">${src?`<button class="btn pri" data-y="gen" data-src="${src}">สร้างจากปี ${src}</button>`:''}<button class="btn" data-y="blank">เริ่มแบบว่าง</button></div></div>`;
+    return;
+  }
+  const n=y.note;
+  if(!n){$('yNote').innerHTML='';return}
+  const gs=['t101','md','md5'];
+  $('yNote').innerHTML=`<div class="ynote"><b>ปี ${BE} สร้างจากปี ${n.from} — ช่วยตรวจก่อนประกาศ</b><ul>
+    <li>คัดลอกวันหยุดวันที่ตายตัว: ${gs.map(g=>`${GR[g].mini} ${n.copied[g]} วัน`).join(' · ')}</li>
+    <li>วันชดเชยที่คำนวณให้ (ป้ายกรอบส้ม): ${gs.map(g=>`${GR[g].mini} ${n.auto[g]} วัน`).join(' · ')}</li>
+    ${n.skip&&n.skip.length?`<li>ยังไม่ได้ลงชดเชย: ${n.skip.map(x=>esc(x.t)+' ('+x.gs.join(', ')+')').join(' · ')} — ลงเองในปีถัดไปถ้าจะหยุดชดเชย</li>`:''}
+    <li><b>ต้องเพิ่มเอง:</b> วันหยุดทางจันทรคติ${n.lunar.length?` (ปีก่อนมี ${n.lunar.join(', ')})`:' เช่น มาฆบูชา วิสาขบูชา อาสาฬหบูชา'} และวันแลกวันหยุดตามประกาศของปี ${BE}</li></ul>
+    <div class="row"><button class="btn" data-y="ok">ตรวจแล้ว ซ่อนข้อความนี้</button></div></div>`;
+}
+function goYear(be){setYear(be);moving=null;try{localStorage.setItem('hol-sys-year',BE)}catch(e){}render()}
+$('ySel').onchange=e=>goYear(e.target.value);
+$('yPrev').onclick=()=>goYear(BE-1);$('yNext').onclick=()=>goYear(BE+1);
+$('yNote').addEventListener('click',e=>{
+  const b=e.target.closest('[data-y]');if(!b)return;const a=b.dataset.y,be=BE;
+  if(a==='gen')commit(()=>{ALL.years[be]=genYear(+b.dataset.src,be)},`สร้างวันหยุดปี ${be} แล้ว — ตรวจวันจันทรคติและวันแลกต่อ`);
+  if(a==='blank')commit(()=>{ALL.years[be]={md:{hol:[]},md5:{hol:[]},t101:{hol:[]},base:{md:[],md5:[],t101:[]}}},`เริ่มปี ${be} แบบว่างแล้ว`);
+  if(a==='ok')commit(()=>{delete YD().note});
+});
 function setView(v){view=v;moving=null;try{localStorage.setItem('md-hol-view2',v)}catch(e){}render()}
 
 function showDlg(id){const d=$(id);try{d.showModal()}catch(e){d.setAttribute('open','')}}
@@ -340,11 +441,10 @@ function openDay(k){
   if(view==='cmp'){
     const st=g=>{const x=listOf(g).find(h=>h.d===k);return x?`${esc(x.name)}<br><span class="tag fill" style="background:${GR[g].fill};color:${GR[g].ink}">${esc(x.type)}</span>`:(offFor(g,k)?'วันหยุดประจำสัปดาห์':'ทำงานปกติ')};
     b.innerHTML=head+`<div class="cmpBox">${PAIRS[pair].map(g=>`<div style="border-left:6px solid ${GR[g].fill}"><b style="color:${GR[g].txt}">${GR[g].full}</b>${st(g)}</div>`).join('')}</div><div class="row">${PAIRS[pair].filter(EDIT).map(g=>`<button class="btn" data-a="edit" data-g="${g}">แก้ฝั่ง${GR[g].short}</button>`).join('')}<span class="sp"></span><button class="btn" data-a="close">ปิด</button></div>`;
-  }else if(!EDIT(view)){
-    const o=H101.find(h=>h.d===k);
-    b.innerHTML=head+`<p>${o?esc(o.name)+`<br><span class="tag fill" style="background:${C.tB};color:#fff">${esc(o.type)}</span>`:(isOff(k)?'วันหยุดประจำสัปดาห์':'วันทำงานปกติ')}</p><p class="sub">ประกาศของ 101 แก้ไม่ได้ — สลับไปที่แท็บมดงานเพื่อปรับวันหยุด</p><div class="row"><span class="sp"></span><button class="btn" data-a="close">ปิด</button></div>`;
+  }else if(!YD()){
+    b.innerHTML=head+`<p class="sub">ปี ${BE} ยังไม่มีวันหยุด — กด "สร้างจากปีก่อน" หรือ "เริ่มแบบว่าง" ที่ด้านข้างก่อน</p><div class="row"><span class="sp"></span><button class="btn" data-a="close">ปิด</button></div>`;
   }else{
-    const h=S[view].hol.find(x=>x.d===k), o=defMap(view).get(k), o101=H101.find(x=>x.d===k);
+    const h=YD()[view].hol.find(x=>x.d===k), o=defMap(view).get(k), o101=listOf('t101').find(x=>x.d===k);
     if(h){
       b.innerHTML=head+`
       <label class="fld">ชื่อวันหยุด<input id="fName" value="${esc(h.name)}"></label>
@@ -353,7 +453,7 @@ function openDay(k){
     }else{
       const src=o||o101;
       b.innerHTML=head.replace('</div>',`${isOff(k)?' · ตรงกับวันหยุดประจำสัปดาห์':''}</div>`)+`
-      ${src?`<p class="sub">${o?'ค่าตั้งต้น':'101'}หยุดวันนี้ (${esc(src.name)})</p>`:''}
+      ${src?`<p class="sub">${o&&view!=='md'?'ค่าตั้งต้น':'101'}หยุดวันนี้ (${esc(src.name)})</p>`:''}
       <label class="fld">ชื่อวันหยุด<input id="fName" value="${esc(src?src.name:'')}" placeholder="เช่น ชดเชยวัน…"></label>
       <label class="fld">ประเภท<select id="fType">${TYPES.map(t=>`<option${t===(src?src.type:'วันหยุดบริษัท')?' selected':''}>${t}</option>`).join('')}</select></label>
       <div class="row"><span class="sp"></span><button class="btn" data-a="close">ยกเลิก</button><button class="btn pri" data-a="add">เพิ่มวันหยุด</button></div>`;
@@ -365,8 +465,8 @@ function openDay(k){
 function doMove(to){
   const from=moving,g=view;moving=null;
   if(to===from){render();return}
-  if(S[g].hol.some(h=>h.d===to)){toast('วันนั้นเป็นวันหยุดอยู่แล้ว');moving=from;return}
-  commit(()=>{const h=S[g].hol.find(x=>x.d===from);h.from=h.from||from;h.d=to;if(h.from===to)delete h.from},`ย้ายไป ${fmtS(to)} แล้ว`);
+  if(YD()[g].hol.some(h=>h.d===to)){toast('วันนั้นเป็นวันหยุดอยู่แล้ว');moving=from;return}
+  commit(()=>{const h=YD()[g].hol.find(x=>x.d===from);h.from=h.from||from;h.d=to;if(h.from===to)delete h.from},`ย้ายไป ${fmtS(to)} แล้ว`);
 }
 $('dlgBody').addEventListener('click',e=>{
   const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a;
@@ -375,21 +475,21 @@ $('dlgBody').addEventListener('click',e=>{
   if((a==='save'||a==='add')&&!name){$('fName').focus();toast('ใส่ชื่อวันหยุดก่อน');return}
   closeDlg('dlg');
   if(a==='edit'){setView(el.dataset.g);openDay(k)}
-  if(a==='save')commit(()=>{const h=S[g].hol.find(x=>x.d===k);h.name=name;h.type=type},'บันทึกแล้ว');
-  if(a==='add')commit(()=>S[g].hol.push({d:k,name,type}),`เพิ่มวันหยุด ${fmtS(k)}`);
-  if(a==='del')commit(()=>{S[g].hol=S[g].hol.filter(x=>x.d!==k)},`${fmtS(k)} เป็นวันทำงานแล้ว`);
+  if(a==='save')commit(()=>{const h=YD()[g].hol.find(x=>x.d===k);h.name=name;h.type=type;delete h.auto;delete h.chk},'บันทึกแล้ว');
+  if(a==='add')commit(()=>YD()[g].hol.push({d:k,name,type}),`เพิ่มวันหยุด ${fmtS(k)}`);
+  if(a==='del')commit(()=>{YD()[g].hol=YD()[g].hol.filter(x=>x.d!==k)},`${fmtS(k)} เป็นวันทำงานแล้ว`);
   if(a==='move'){moving=k;render()}
 });
 $('dlgBody').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='fName'){e.preventDefault();$('dlgBody').querySelector('[data-a=save],[data-a=add]')?.click()}});
 $('months').addEventListener('click',e=>{const b=e.target.closest('.d');if(b)openDay(b.dataset.k)});
 $('list').addEventListener('click',e=>{const li=e.target.closest('li[data-k]');if(li)openDay(li.dataset.k)});
-$('gone').addEventListener('click',e=>{const li=e.target.closest('li[data-k]');if(li){const g=view,o=defMap(g).get(li.dataset.k);commit(()=>S[g].hol.push({...o}),`คืนวันหยุด ${fmtS(o.d)}`)}});
+$('gone').addEventListener('click',e=>{const li=e.target.closest('li[data-k]');if(li){const g=view,o=defMap(g).get(li.dataset.k);commit(()=>YD()[g].hol.push({d:o.d,name:o.name,type:o.type}),`คืนวันหยุด ${fmtS(o.d)}`)}});
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button[data-v]');if(b)setView(b.dataset.v)});
 $('pairs').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b){pair=+b.dataset.p;try{localStorage.setItem('md-hol-pair',pair)}catch(x){}render()}});
 $('bCancel').onclick=()=>{moving=null;render()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&moving){moving=null;render()}});
-$('bUndo').onclick=()=>{if(!hist.length)return;S=hist.pop();persist();render();toast('ย้อนกลับแล้ว')};
-$('bReset').onclick=()=>{const g=view;commit(()=>{S[g].hol=clone(GR[g].def)},'กลับไปใช้ค่าเริ่มต้นแล้ว (กดย้อนกลับได้)')};
+$('bUndo').onclick=()=>{if(!hist.length)return;ALL=hist.pop();persist();render();toast('ย้อนกลับแล้ว')};
+$('bReset').onclick=()=>{const g=view;commit(()=>{YD()[g].hol=g==='md'?clone(listOf('t101')).map(h=>({d:h.d,name:h.name,type:h.type})):clone(YD().base[g])},'กลับไปใช้ค่าตั้งต้นแล้ว (กดย้อนกลับได้)')};
 $('imgClose').onclick=()=>closeDlg('imgDlg');
 
 /* ---------- JPG ---------- */
@@ -417,9 +517,9 @@ async function drawJpg(){
     leg=[['split','หยุดทั้งคู่'],[GR[PA].fill,'เฉพาะ'+GR[PA].short],[GR[PB].fill,'เฉพาะ'+GR[PB].short],[C.sun,'วันหยุดประจำสัปดาห์ของทั้งคู่']];
     right=[`${GR[PA].short} ${listOf(PA).length} วัน`,`${GR[PB].short} ${listOf(PB).length} วัน`];
   }else{
-    const g=view,list=listOf(g),ed=EDIT(g);
+    const g=view,list=listOf(g),ed=g!=='t101';
     FILL=ed?{hol:[C.mdA,C.tA],chg:[C.mdB,'#fff']}:{hol:[C.tB,'#fff']};
-    rows=list.map(h=>({k:h.d,kind:changed(g,h)?'chg':'hol',name:h.name,sub:h.from?'ย้ายมาจาก '+fmtS(h.from):''}));
+    rows=list.map(h=>({k:h.d,kind:ed&&changed(g,h)?'chg':'hol',name:h.name,sub:h.from?'ย้ายมาจาก '+fmtS(h.from):''}));
     title='ประกาศวันหยุดตามประเพณี';company=GR[g].full;headBg=GR[g].head;headInk=GR[g].headInk;stripe=GR[g].stripe;monHead=ed?C.mdB:C.tA;
     dateTxt=ed?{hol:C.mdB,chg:C.mdB}:{hol:C.tBt};
     const offTxt=GR[g].off.length>1?'วันหยุดประจำสัปดาห์ (ส.–อา.)':'วันหยุดประจำสัปดาห์ (อา.)';
@@ -494,7 +594,7 @@ const fileTag=()=>view==='cmp'&&PAIRS[pair].length===3?'เทียบ3กล�
 $('bJpg').onclick=async()=>{
   const b=$('bJpg');b.disabled=true;b.textContent='กำลังสร้างรูป…';
   try{
-    const cv=await drawJpg(),name=`วันหยุด2570_${fileTag()}.jpg`;
+    const cv=await drawJpg(),name=`วันหยุด${BE}_${fileTag()}.jpg`;
     const blob=await new Promise(r=>cv.toBlob(r,'image/jpeg',0.92));
     let ok=false;
     if(dl){try{await dl.save({filename:name,data:blob});ok=true;toast('ดาวน์โหลดแล้ว')}catch(e){if(e&&e.code==='declined')ok=true}}
@@ -508,7 +608,7 @@ $('bCsv').onclick=async()=>{
   if(view==='cmp'&&PAIRS[pair].length===3){const G=PAIRS[pair];rows=[['ลำดับ','วันที่','วัน'].concat(G.map(g=>GR[g].full),['สถานะ'])].concat(union3().map((u,i)=>[i+1,dt(u.d),WD[dow(u.d)]].concat(G.map(g=>u.x[g]?u.x[g].name:'ทำงาน'),[u.n===3?'หยุดทั้ง 3 กลุ่ม':'หยุดเฉพาะ '+triOn(u).map(g=>GR[g].short).join(', ')])))}
   else if(view==='cmp'){const [A,B]=PAIRS[pair];rows=[['ลำดับ','วันที่','วัน',GR[A].full,GR[B].full,'สถานะ']].concat(union().map((u,i)=>[i+1,dt(u.d),WD[dow(u.d)],u.a?u.a.name:'-',u.b?u.b.name:'-',kindLabel(u.kind)]))}
   else rows=[['ลำดับ','วันที่','วัน','รายการ','ประเภท','หมายเหตุ']].concat(listOf(view).map((h,i)=>[i+1,dt(h.d),WD[dow(h.d)],h.name,h.type,EDIT(view)?tagOf(view,h).t:'']));
-  const text='﻿'+rows.map(r=>r.map(q).join(',')).join('\r\n'),name=`วันหยุด2570_${fileTag()}.csv`;
+  const text='﻿'+rows.map(r=>r.map(q).join(',')).join('\r\n'),name=`วันหยุด${BE}_${fileTag()}.csv`;
   if(dl){try{await dl.save({filename:name,data:text});toast('ดาวน์โหลดแล้ว')}catch(e){if(!(e&&e.code==='declined'))toast('ดาวน์โหลดไม่ได้ในหน้านี้')}}
   else if(!inClaude()){saveLocal(new Blob([text],{type:'text/csv;charset=utf-8'}),name);toast('ดาวน์โหลดแล้ว')}
   else{try{await navigator.clipboard.writeText(text.slice(1));toast('คัดลอกตารางแล้ว — วางใน Excel ได้เลย')}catch(e){toast('ดาวน์โหลดไม่ได้ในหน้านี้')}}
@@ -518,11 +618,11 @@ $('bCsv').onclick=async()=>{
 $('bSave').onclick=async()=>{
   if(!artifactCap)return;
   const b=$('bSave');b.disabled=true;b.textContent='กำลังบันทึก…';
-  const data=clone(S);data.updated=new Date().toLocaleString('th-TH',{dateStyle:'medium',timeStyle:'short'});
+  const data=clone(ALL);data.updated=new Date().toLocaleString('th-TH',{dateStyle:'medium',timeStyle:'short'});
   const json=JSON.stringify(data).replace(/</g,'\\u003c');
   const body=TPL_BODY.replace(/(<script type="application\/json" id="state" data-k="">)[\s\S]*?(<\/script>)/,(_,a,z)=>a+json+z);
   const doc=`<!DOCTYPE html>\n<html lang="th">\n<head>\n${TPL_HEAD}\n</head>\n<body data-k="" data-v="md">\n${body}\n</body>\n</html>`;
-  try{await artifactCap.publish(doc);try{localStorage.removeItem('md-hol-2570-v2')}catch(e){}toast('บันทึกแล้ว ทุกคนจะเห็นวันหยุดชุดนี้')}
+  try{await artifactCap.publish(doc);try{localStorage.removeItem('hol-sys-v3')}catch(e){}toast('บันทึกแล้ว ทุกคนจะเห็นวันหยุดชุดนี้')}
   catch(e){toast(e&&(e.code==='not_writer'||e.code==='not_granted')?'คุณดูได้อย่างเดียว บันทึกให้ทุกคนไม่ได้':'บันทึกไม่สำเร็จ ลองอีกครั้ง');b.disabled=false}
   b.textContent='บันทึกให้ทุกคนเห็น';
 };
